@@ -1,0 +1,503 @@
+﻿{
+  "Scenario": "Regression",
+  "DataSource": {
+    "Version": 3,
+    "EscapeCharacter": "\"",
+    "ReadMultiLines": false,
+    "KeepDiacritics": false,
+    "KeepPunctuations": false,
+    "AllowQuoting": false,
+    "Type": "TabularFile",
+    "FilePath": "C:\\Users\\Medeia\\Desktop\\sephora_website_dataset.csv",
+    "Delimiter": ",",
+    "DecimalMarker": ".",
+    "HasHeader": true,
+    "ColumnProperties": [
+      {
+        "ColumnName": "id",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "brand",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "category",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "name",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "size",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "rating",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "number_of_reviews",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "love",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "price",
+        "ColumnPurpose": "Label",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "value_price",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "URL",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "MarketingFlags",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Boolean",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "MarketingFlags_content",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "options",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "details",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "how_to_use",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "ingredients",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "online_only",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "exclusive",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "limited_edition",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "limited_time_offer",
+        "ColumnPurpose": "Ignore",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      }
+    ]
+  },
+  "Environment": {
+    "Type": "LocalCPU",
+    "Version": 1
+  },
+  "RunHistory": {
+    "Version": 3,
+    "Type": "Result",
+    "Trials": [
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.12057958808207903,
+        "RuntimeInSeconds": 1.444,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e6",
+          "e0": {
+            "OutputColumnNames": [
+              "brand",
+              "category"
+            ],
+            "InputColumnNames": [
+              "brand",
+              "category"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ],
+            "InputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ]
+          },
+          "e2": {
+            "InputColumnName": "name",
+            "OutputColumnName": "name"
+          },
+          "e3": {
+            "InputColumnNames": [
+              "brand",
+              "category",
+              "rating",
+              "number_of_reviews",
+              "name"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e6": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 21,
+            "LearningRate": 0.71343340861749849,
+            "NumberOfTrees": 134,
+            "SubsampleFraction": 0.99999977667298645,
+            "MaximumBinCountPerFeature": 391,
+            "FeatureFraction": 0.9737823457037672,
+            "L1Regularization": 2E-10,
+            "L2Regularization": 0.99999977667298645,
+            "LabelColumnName": "price",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeRegression",
+        "Score": 0.074092520058844036,
+        "RuntimeInSeconds": 1.128,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "brand",
+              "category"
+            ],
+            "InputColumnNames": [
+              "brand",
+              "category"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ],
+            "InputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ]
+          },
+          "e2": {
+            "InputColumnName": "name",
+            "OutputColumnName": "name"
+          },
+          "e3": {
+            "InputColumnNames": [
+              "brand",
+              "category",
+              "rating",
+              "number_of_reviews",
+              "name"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfLeaves": 74,
+            "MinimumExampleCountPerLeaf": 9,
+            "NumberOfTrees": 4,
+            "MaximumBinCountPerFeature": 308,
+            "FeatureFraction": 0.9178180280458057,
+            "LearningRate": 0.99999977667298645,
+            "LabelColumnName": "price",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeRegression",
+        "Score": 0.073899566038238551,
+        "RuntimeInSeconds": 0.932,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "brand",
+              "category"
+            ],
+            "InputColumnNames": [
+              "brand",
+              "category"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ],
+            "InputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ]
+          },
+          "e2": {
+            "InputColumnName": "name",
+            "OutputColumnName": "name"
+          },
+          "e3": {
+            "InputColumnNames": [
+              "brand",
+              "category",
+              "rating",
+              "number_of_reviews",
+              "name"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfLeaves": 47,
+            "MinimumExampleCountPerLeaf": 9,
+            "NumberOfTrees": 4,
+            "MaximumBinCountPerFeature": 296,
+            "FeatureFraction": 0.94522904852798117,
+            "LearningRate": 0.99999977667298645,
+            "LabelColumnName": "price",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeRegression",
+        "Score": 0.072845346371365083,
+        "RuntimeInSeconds": 0.986,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "brand",
+              "category"
+            ],
+            "InputColumnNames": [
+              "brand",
+              "category"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ],
+            "InputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ]
+          },
+          "e2": {
+            "InputColumnName": "name",
+            "OutputColumnName": "name"
+          },
+          "e3": {
+            "InputColumnNames": [
+              "brand",
+              "category",
+              "rating",
+              "number_of_reviews",
+              "name"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfLeaves": 64,
+            "MinimumExampleCountPerLeaf": 9,
+            "NumberOfTrees": 4,
+            "MaximumBinCountPerFeature": 209,
+            "FeatureFraction": 0.93710489825532339,
+            "LearningRate": 0.99999977667298645,
+            "LabelColumnName": "price",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmRegression",
+        "Score": 0.0720485205266308,
+        "RuntimeInSeconds": 4.172,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e6",
+          "e0": {
+            "OutputColumnNames": [
+              "brand",
+              "category"
+            ],
+            "InputColumnNames": [
+              "brand",
+              "category"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ],
+            "InputColumnNames": [
+              "rating",
+              "number_of_reviews"
+            ]
+          },
+          "e2": {
+            "InputColumnName": "name",
+            "OutputColumnName": "name"
+          },
+          "e3": {
+            "InputColumnNames": [
+              "brand",
+              "category",
+              "rating",
+              "number_of_reviews",
+              "name"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e6": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 20,
+            "LearningRate": 0.945040258454604,
+            "NumberOfTrees": 1738,
+            "SubsampleFraction": 0.65256495726877872,
+            "MaximumBinCountPerFeature": 359,
+            "FeatureFraction": 0.99999999,
+            "L1Regularization": 2E-10,
+            "L2Regularization": 0.99999977667298645,
+            "LabelColumnName": "price",
+            "FeatureColumnName": "Features"
+          }
+        }
+      }
+    ],
+    "Estimators": {
+      "e0": "OneHotEncoding",
+      "e1": "ReplaceMissingValues",
+      "e2": "FeaturizeText",
+      "e3": "Concatenate",
+      "e4": "FastTreeRegression",
+      "e5": "FastForestRegression",
+      "e6": "LightGbmRegression",
+      "e7": "LbfgsPoissonRegressionRegression",
+      "e8": "SdcaRegression"
+    },
+    "Schema": "e0 * e1 * e2 * e3 * (e4 + e5 + e6 + e7 + e8)",
+    "MetricName": "RSquared",
+    "ModelFilePath": "E:\\Dezvoltarea de Sisteme Big Data\\SephoraCosmetics\\PricePrediction.mlnet"
+  },
+  "Type": "TrainingConfig",
+  "Version": 5,
+  "TrainingOption": {
+    "Version": 2,
+    "Subsampling": false,
+    "Type": "RegressionTrainingOption",
+    "TrainingTime": 600,
+    "LabelColumn": "price",
+    "ValidationOption": {
+      "Version": 0,
+      "Type": "TrainValidateSplitValidationOption",
+      "SplitRatio": 0.2
+    }
+  }
+}

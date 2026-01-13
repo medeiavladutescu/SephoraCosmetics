@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Predicție Preț ";
+}
+
+<div class="container mt-5">
+    <h2> Estimează Prețul (Machine Learning)</h2>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="PredictPrice" method="post">
+                <div class="form-group mb-3">
+                    <label>Brand:</label>
+                    <input type="text" name="brand" class="form-control" placeholder="Ex: Dior" required />
+                </div>
+                <div class="form-group mb-3">
+                    <label>Categorie:</label>
+                    <input type="text" name="category" class="form-control" placeholder="Ex: Perfume" required />
+                </div>
+                <div class="form-group mb-3">
+                    <label>Rating (1-5):</label>
+                    <input type="number" step="0.1" name="rating" class="form-control" value="4.5" />
+                </div>
+                <div class="form-group mb-3">
+                    <label>Număr Review-uri:</label>
+                    <input type="number" name="numberOfReviews" class="form-control" value="100" />
+                </div>
+
+                <button type="submit" class="btn btn-success">Calculează Preț</button>
+                <a asp-action="Index" class="btn btn-secondary">Înapoi la Listă</a>
+            </form>
+        </div>
+
+        <div class="col-md-6">
+            @if (ViewBag.PredictedPrice != null)
+            {
+                <div class="alert alert-info text-center mt-4">
+                    <h4>Preț Estimatin de AI:</h4>
+                    <h1 class="display-4 text-success">$@ViewBag.PredictedPrice</h1>
+                </div>
+            }
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger mt-4">
+                    @ViewBag.Error
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Calculator Reduceri";
+}
+
+<div class="container mt-5">
+    <h2>Verifică Cod Reducere (gRPC)</h2>
+    <p>Coduri valabile pentru test: <b>SEPHORA10</b> (10%), <b>SPRING20</b> (20%)</p>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-5">
+            <form asp-action="CheckDiscount" method="post">
+                <div class="form-group mb-3">
+                    <label>Preț Produs ($):</label>
+                    <input type="number" step="0.01" name="price" class="form-control" placeholder="100" required />
+                </div>
+                <div class="form-group mb-3">
+                    <label>Cod Promoțional:</label>
+                    <input type="text" name="code" class="form-control" placeholder="SEPHORA10" required />
+                </div>
+                <button type="submit" class="btn btn-primary">Aplică Reducerea</button>
+                <a asp-action="Index" class="btn btn-secondary">Înapoi</a>
+            </form>
+        </div>
+
+        <div class="col-md-7">
+            @if (ViewBag.FinalPrice != null)
+            {
+                <div class="card bg-light">
+                    <div class="card-body text-center">
+                        <h4>Rezultat:</h4>
+                        <p class="text-muted">Preț inițial: $@ViewBag.OriginalPrice</p>
+                        <h2 class="text-success">$@ViewBag.FinalPrice</h2>
+                        <div class="alert alert-success mt-2">@ViewBag.Message</div>
+                    </div>
+                </div>
+            }
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger">@ViewBag.Error</div>
+            }
+        </div>
+    </div>
+</div>

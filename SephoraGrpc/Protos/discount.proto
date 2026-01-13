@@ -1,0 +1,19 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "SephoraGrpc";
+
+package discount;
+
+service Discountor {
+  rpc GetDiscount (DiscountRequest) returns (DiscountResponse);
+}
+
+message DiscountRequest {
+  string discountCode = 1;
+  double price = 2;
+}
+
+message DiscountResponse {
+  double finalPrice = 1;
+  string message = 2; 
+}

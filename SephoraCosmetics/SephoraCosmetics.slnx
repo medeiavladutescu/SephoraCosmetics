@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../SephoraApi/SephoraApi.csproj" Id="5b8e36f2-3eed-470f-91eb-df53bb9fef29" />
+  <Project Path="../SephoraGrpc/SephoraGrpc.csproj" Id="2251cf96-6554-410d-b201-6bc2ce9367f9" />
+  <Project Path="SephoraCosmetics.csproj" />
+</Solution>

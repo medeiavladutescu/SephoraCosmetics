@@ -1,0 +1,20 @@
+﻿@model SephoraCosmetics.Models.Product
+
+<div>
+    <h4>Detalii Produs</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Nume</dt>
+        <dd class="col-sm-10">@Model.Name</dd>
+        <dt class="col-sm-2">Preț</dt>
+        <dd class="col-sm-10">$@Model.Price</dd>
+        <dt class="col-sm-2">Rating</dt>
+        <dd class="col-sm-10">@Model.Rating / 5</dd>
+        <dt class="col-sm-2">Review-uri</dt>
+        <dd class="col-sm-10">@Model.NumberOfReviews</dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editează</a> |
+    <a asp-action="Index" class="btn btn-secondary">Înapoi</a>
+</div>
